@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1450" viewBox="0 0 1100 1450">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7f8c8d"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2980b9"/>
+    </marker>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a5276"/><stop offset="100%" stop-color="#148f77"/>
+    </linearGradient>
+    <filter id="card"><feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.1"/></filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="1450" fill="#f5f7fa" rx="8"/>
+
+  <!-- Title -->
+  <rect x="0" y="0" width="1100" height="52" fill="url(#titleGrad)" rx="8"/>
+  <rect x="0" y="26" width="1100" height="26" fill="url(#titleGrad)"/>
+  <text x="550" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="white" font-weight="bold">技 术 路 线 图</text>
+
+  <!-- ================================================================ -->
+  <!-- PHASE 1: 研究设计与人群 -->
+  <!-- ================================================================ -->
+  <rect x="30" y="72" width="1040" height="130" rx="10" fill="white" stroke="#e0e5ea" stroke-width="1" filter="url(#card)"/>
+  <!-- Left accent bar -->
+  <rect x="30" y="72" width="6" height="130" rx="3" fill="#2980b9"/>
+  <!-- Phase label -->
+  <rect x="50" y="82" width="130" height="28" rx="14" fill="#2980b9"/>
+  <text x="115" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white" font-weight="bold">Phase 1</text>
+  <text x="195" y="101" font-family="Arial,sans-serif" font-size="15" fill="#1a5276" font-weight="bold">研究设计与人群招募</text>
+
+  <!-- Flow boxes -->
+  <rect x="70" y="125" width="220" height="36" rx="6" fill="#eaf2f8" stroke="#85c1e9" stroke-width="1.5"/>
+  <text x="180" y="148" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#1a5276">宁夏某医科大学 + 某综合大学</text>
+
+  <line x1="296" y1="143" x2="316" y2="143" stroke="#7f8c8d" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="322" y="125" width="240" height="36" rx="6" fill="#eaf2f8" stroke="#85c1e9" stroke-width="1.5"/>
+  <text x="442" y="148" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#1a5276">分层整群随机抽样设计</text>
+
+  <line x1="568" y1="143" x2="588" y2="143" stroke="#7f8c8d" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="594" y="125" width="280" height="36" rx="6" fill="#eaf2f8" stroke="#85c1e9" stroke-width="1.5"/>
+  <text x="734" y="148" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#1a5276">902 名大一至大三学生（知情同意）</text>
+
+  <!-- ================================================================ -->
+  <!-- PHASE 2: 数据采集 -->
+  <!-- ================================================================ -->
+  <line x1="550" y1="202" x2="550" y2="228" stroke="#7f8c8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="30" y="235" width="1040" height="215" rx="10" fill="white" stroke="#e0e5ea" stroke-width="1" filter="url(#card)"/>
+  <rect x="30" y="235" width="6" height="215" rx="3" fill="#148f77"/>
+  <rect x="50" y="245" width="130" height="28" rx="14" fill="#148f77"/>
+  <text x="115" y="264" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white" font-weight="bold">Phase 2</text>
+  <text x="195" y="264" font-family="Arial,sans-serif" font-size="15" fill="#148f77" font-weight="bold">数据采集（三项并行测量）</text>
+
+  <!-- Column 1: PsRS -->
+  <rect x="55" y="290" width="310" height="145" rx="8" fill="#f0faf8" stroke="#a3e4d7" stroke-width="1"/>
+  <rect x="55" y="290" width="310" height="32" rx="8" fill="#148f77"/>
+  <rect x="55" y="310" width="310" height="12" fill="#148f77"/>
+  <text x="210" y="311" text-anchor="middle" font-family="SimHei,sans-serif" font-size="14" fill="white" font-weight="bold">社会风险评估（结构化问卷）</text>
+
+  <text x="75" y="345" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">四维度指标：IC / BL / SSN / SSF</text>
+  <text x="75" y="368" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">二分类编码（0/1）+ 多因素模型加权</text>
+  <text x="75" y="391" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">按 P75 阈值划分高/低风险组</text>
+
+  <!-- Formula box -->
+  <rect x="75" y="405" width="270" height="22" rx="4" fill="white" stroke="#148f77" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="210" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#148f77" font-weight="bold">PsRS = ( S_i * Beta_i  * n )  /  ( Beta_i )</text>
+
+  <!-- Column 2: BFP -->
+  <rect x="390" y="290" width="310" height="145" rx="8" fill="#f0faf8" stroke="#a3e4d7" stroke-width="1"/>
+  <rect x="390" y="290" width="310" height="32" rx="8" fill="#148f77"/>
+  <rect x="390" y="310" width="310" height="12" fill="#148f77"/>
+  <text x="545" y="311" text-anchor="middle" font-family="SimHei,sans-serif" font-size="14" fill="white" font-weight="bold">体脂测量（BIA 生物电阻抗）</text>
+
+  <text x="410" y="345" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">标准化流程：空腹 + 预热 5-8 min</text>
+  <text x="410" y="368" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">BFP = 脂肪质量(kg) / 体重(kg) * 100%</text>
+  <text x="410" y="391" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">肥胖阈值：男性 >= 20%, 女性 >= 30%</text>
+  <text x="410" y="414" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">弥补 BMI 无法区分肌肉与脂肪的缺陷</text>
+
+  <!-- Column 3: DS -->
+  <rect x="725" y="290" width="320" height="145" rx="8" fill="#f0faf8" stroke="#a3e4d7" stroke-width="1"/>
+  <rect x="725" y="290" width="320" height="32" rx="8" fill="#148f77"/>
+  <rect x="725" y="310" width="320" height="12" fill="#148f77"/>
+  <text x="885" y="311" text-anchor="middle" font-family="SimHei,sans-serif" font-size="14" fill="white" font-weight="bold">抑郁评估（PHQ-9 量表）</text>
+
+  <text x="745" y="345" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">9条目, 0-3 Likert评分, 总分0-27</text>
+  <text x="745" y="368" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">三级严重度分类：</text>
+  <text x="745" y="391" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">无(0-4) / 轻度(5-9) / 中重度(>=10)</text>
+  <text x="745" y="414" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">与 DSM-5 重性抑郁障碍诊断标准一致</text>
+
+  <!-- Converge arrows -->
+  <line x1="210" y1="435" x2="210" y2="452" stroke="#7f8c8d" stroke-width="1.5"/>
+  <line x1="545" y1="435" x2="545" y2="452" stroke="#7f8c8d" stroke-width="1.5"/>
+  <line x1="885" y1="435" x2="885" y2="452" stroke="#7f8c8d" stroke-width="1.5"/>
+  <line x1="210" y1="455" x2="885" y2="455" stroke="#7f8c8d" stroke-width="2"/>
+  <line x1="550" y1="455" x2="550" y2="470" stroke="#7f8c8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- ================================================================ -->
+  <!-- PHASE 3: 统计分析 -->
+  <!-- ================================================================ -->
+  <rect x="30" y="478" width="1040" height="195" rx="10" fill="white" stroke="#e0e5ea" stroke-width="1" filter="url(#card)"/>
+  <rect x="30" y="478" width="6" height="195" rx="3" fill="#e67e22"/>
+  <rect x="50" y="488" width="130" height="28" rx="14" fill="#e67e22"/>
+  <text x="115" y="507" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white" font-weight="bold">Phase 3</text>
+  <text x="195" y="507" font-family="Arial,sans-serif" font-size="15" fill="#e67e22" font-weight="bold">统计分析（R 4.1.2 / 双侧 P &lt; 0.05）</text>
+
+  <!-- Box 1: Ordinal LR -->
+  <rect x="55" y="528" width="500" height="65" rx="6" fill="#fef9e7" stroke="#f5b041" stroke-width="1.5"/>
+  <text x="305" y="550" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#e67e22" font-weight="bold">Ordinal Logistic 回归（3 个序贯模型）</text>
+  <text x="305" y="570" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">M1: 未校正  -->  M2: +BMI +成长环境  -->  M3: +T-PsRS</text>
+
+  <!-- Box 2: RCS -->
+  <rect x="575" y="528" width="470" height="65" rx="6" fill="#fef9e7" stroke="#f5b041" stroke-width="1.5"/>
+  <text x="810" y="550" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#e67e22" font-weight="bold">限制性立方样条（RCS）</text>
+  <text x="810" y="570" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">4 节点（P5, P35, P65, P95）+ 非线性检验 + T-PsRS 分层分析</text>
+
+  <!-- Box 3: Joint effects -->
+  <rect x="55" y="608" width="990" height="50" rx="6" fill="#eaf2f8" stroke="#85c1e9" stroke-width="1.5"/>
+  <text x="550" y="631" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#1a5276" font-weight="bold">BFP x PsRS 联合效应分析</text>
+  <text x="550" y="651" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">四暴露类别 Ordinal Logistic 回归 (非肥胖+低风险 [Ref] / 非肥胖+高风险 / 肥胖+低风险 / 肥胖+高风险) + 乘法交互项检验</text>
+
+  <!-- Arrow -->
+  <line x1="550" y1="673" x2="550" y2="698" stroke="#7f8c8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- ================================================================ -->
+  <!-- PHASE 4: 核心结果 -->
+  <!-- ================================================================ -->
+  <rect x="30" y="706" width="1040" height="200" rx="10" fill="white" stroke="#e0e5ea" stroke-width="1" filter="url(#card)"/>
+  <rect x="30" y="706" width="6" height="200" rx="3" fill="#c0392b"/>
+  <rect x="50" y="716" width="130" height="28" rx="14" fill="#c0392b"/>
+  <text x="115" y="735" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white" font-weight="bold">Phase 4</text>
+  <text x="195" y="735" font-family="Arial,sans-serif" font-size="15" fill="#c0392b" font-weight="bold">核心结果</text>
+
+  <!-- R1 -->
+  <rect x="55" y="755" width="310" height="65" rx="6" fill="#fdedec" stroke="#f1948a" stroke-width="1.5"/>
+  <text x="210" y="778" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#c0392b" font-weight="bold">BFP 独立效应 + 剂量-反应</text>
+  <text x="210" y="798" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#2c3e50">每 +1% BFP -- DS风险 +3.7%</text>
+  <text x="210" y="815" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">OR = 1.037 (1.018-1.057), P &lt; 0.001</text>
+
+  <!-- R2 -->
+  <rect x="385" y="755" width="310" height="65" rx="6" fill="#fdedec" stroke="#f1948a" stroke-width="1.5"/>
+  <text x="540" y="778" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#c0392b" font-weight="bold">T-PsRS 主效应（最强预测因子）</text>
+  <text x="540" y="798" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#2c3e50">高 T-PsRS -- DS 风险 ~7倍</text>
+  <text x="540" y="815" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">OR = 7.051 (5.090-9.769), P &lt; 0.001</text>
+
+  <!-- R3 -->
+  <rect x="715" y="755" width="330" height="65" rx="6" fill="#fdedec" stroke="#f1948a" stroke-width="1.5"/>
+  <text x="880" y="778" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#c0392b" font-weight="bold">线性剂量-反应关系</text>
+  <text x="880" y="798" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#2c3e50">正线性, 无阈值效应</text>
+  <text x="880" y="815" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">P_overall &lt; 0.001, P_nonlinear = 0.31</text>
+
+  <!-- R4 joint -->
+  <rect x="55" y="830" width="500" height="58" rx="6" fill="#c0392b" opacity="0.08" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="305" y="854" text-anchor="middle" font-family="SimHei,sans-serif" font-size="13" fill="#c0392b" font-weight="bold">BFP x T-PsRS 联合效应: 肥胖 + 高 PsRS -- OR = 13.70 (8.72-21.53)</text>
+  <text x="305" y="878" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">P_interaction = 0.080 (非显著乘法交互，以叠加效应为主)</text>
+
+  <!-- R5 domain -->
+  <rect x="580" y="830" width="465" height="58" rx="6" fill="#c0392b" opacity="0.08" stroke="#c0392b" stroke-width="1.5"/>
+  <text x="812" y="850" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50" font-weight="bold">领域特异性（联合效应排序）</text>
+  <text x="812" y="872" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">BL (OR=13.02)  &gt;  SSN (8.29)  &gt;  IC (7.71)  &gt;  SSF (3.57)</text>
+
+  <!-- Arrow -->
+  <line x1="550" y1="906" x2="550" y2="932" stroke="#7f8c8d" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- ================================================================ -->
+  <!-- PHASE 5: 结论与转化 -->
+  <!-- ================================================================ -->
+  <rect x="30" y="940" width="1040" height="140" rx="10" fill="white" stroke="#e0e5ea" stroke-width="1" filter="url(#card)"/>
+  <rect x="30" y="940" width="6" height="140" rx="3" fill="#27ae60"/>
+  <rect x="50" y="950" width="130" height="28" rx="14" fill="#27ae60"/>
+  <text x="115" y="969" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="white" font-weight="bold">Phase 5</text>
+  <text x="195" y="969" font-family="Arial,sans-serif" font-size="15" fill="#27ae60" font-weight="bold">结论与转化应用</text>
+
+  <!-- Output boxes -->
+  <rect x="55" y="995" width="480" height="70" rx="8" fill="#eafaf1" stroke="#82e0aa" stroke-width="1.5"/>
+  <text x="295" y="1020" text-anchor="middle" font-family="SimHei,sans-serif" font-size="14" fill="#1e8449" font-weight="bold">学术产出: SCI 论文 1 篇</text>
+  <text x="295" y="1042" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">Journal of Affective Disorders / BMC Public Health</text>
+  <text x="295" y="1058" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">独立效应 + 剂量反应 + 四领域联合效应</text>
+
+  <rect x="560" y="995" width="485" height="70" rx="8" fill="#eafaf1" stroke="#82e0aa" stroke-width="1.5"/>
+  <text x="802" y="1020" text-anchor="middle" font-family="SimHei,sans-serif" font-size="14" fill="#1e8449" font-weight="bold">转化工具: 交互式网页平台</text>
+  <text x="802" y="1042" text-anchor="middle" font-family="SimHei,sans-serif" font-size="12" fill="#2c3e50">PHQ-9自评 | PsRS问卷 | BIA预约 | 风险仪表盘 | 分级干预</text>
+  <text x="802" y="1058" text-anchor="middle" font-family="SimHei,sans-serif" font-size="11" fill="#7f8c8d">筛查 -- 评估 -- 反馈 -- 转介 一体化闭环</text>
+
+  <!-- ================================================================ -->
+  <!-- FOOTER: 方法标注 -->
+  <!-- ================================================================ -->
+  <rect x="30" y="1100" width="1040" height="80" rx="6" fill="#fafbfc" stroke="#e0e5ea" stroke-width="1"/>
+  <g font-family="SimHei,sans-serif" font-size="12">
+    <text x="70" y="1125" fill="#7f8c8d">研究类型</text>
+    <text x="70" y="1150" fill="#2c3e50" font-weight="bold">横断面研究</text>
+    <text x="220" y="1125" fill="#7f8c8d">抽样方法</text>
+    <text x="220" y="1150" fill="#2c3e50" font-weight="bold">分层整群随机抽样</text>
+    <text x="420" y="1125" fill="#7f8c8d">伦理审批</text>
+    <text x="420" y="1150" fill="#2c3e50" font-weight="bold">宁医大伦理委 No.2023009</text>
+    <text x="650" y="1125" fill="#7f8c8d">统计方法</text>
+    <text x="650" y="1150" fill="#2c3e50" font-weight="bold">Ordinal LR + RCS</text>
+    <text x="870" y="1125" fill="#7f8c8d">软件 + 标准</text>
+    <text x="870" y="1150" fill="#2c3e50" font-weight="bold">R 4.1.2 / P &lt; 0.05</text>
+  </g>
+
+  <!-- Left timeline dots -->
+  <circle cx="23" cy="137" r="5" fill="#2980b9"/>
+  <circle cx="23" cy="342" r="5" fill="#148f77"/>
+  <circle cx="23" cy="575" r="5" fill="#e67e22"/>
+  <circle cx="23" cy="806" r="5" fill="#c0392b"/>
+  <circle cx="23" cy="1010" r="5" fill="#27ae60"/>
+  <line x1="23" y1="142" x2="23" y2="337" stroke="#dee2e6" stroke-width="1.5" stroke-dasharray="4,6"/>
+  <line x1="23" y1="347" x2="23" y2="570" stroke="#dee2e6" stroke-width="1.5" stroke-dasharray="4,6"/>
+  <line x1="23" y1="580" x2="23" y2="801" stroke="#dee2e6" stroke-width="1.5" stroke-dasharray="4,6"/>
+  <line x1="23" y1="811" x2="23" y2="1005" stroke="#dee2e6" stroke-width="1.5" stroke-dasharray="4,6"/>
+</svg>
